@@ -4,25 +4,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>DiskScope</title>
         <item>
-            <title>0.1.3</title>
-            <pubDate>Thu, 19 Nov 2026 07:58:57 +0800</pubDate>
-            <sparkle:version>4</sparkle:version>
-            <sparkle:shortVersionString>0.1.3</sparkle:shortVersionString>
+            <title>0.2.0</title>
+            <pubDate>Mon, 23 Nov 2026 22:32:46 +1100</pubDate>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[**Control how much space cached scans use**
+            <description sparkle:format="markdown"><![CDATA[# DiskScope 0.2.0
 
-- Settings → Cached Scans now shows current cache storage usage.
-- Set a maximum cache size from 64 to 16,384 MiB. The default remains 1,024 MiB (1 GiB).
-- Both scan-count and size limits apply. Lowering a limit removes cached metadata immediately; your scanned files and open results stay intact.
-- Scans larger than the chosen budget remain open but are not cached. Size limits persist across launches and apply to new scans.
+- Scan beyond three million records with an adaptive memory budget and precise partial-result explanations.
+- See filesystem-reported free space and unaccounted usage in a separate volume-capacity ring. File maps continue to use your selected logical or allocated size metric.
+- Explore grouped small items through paged results, identify hovered map items in the hierarchy, and navigate the sunburst with keyboard controls.
+- Keep existing cached scans, saved locations, cache limits and the native DMG installation workflow.
 
-Apple Silicon · macOS 14 or later. This free release is self-signed and unnotarized; first-launch approval remains under your control. Existing automatic updates use the signed feed.
+Apple Silicon · macOS 14 or later. This free release is self-signed and unnotarized. Existing automatic updates use the signed feed. Volume totals and scanned allocation are different measures; unaccounted space is not necessarily reclaimable.
 ]]></description>
-            <enclosure url="https://github.com/MES30004E/DiskScope/releases/download/v0.1.3/DiskScope-0.1.3-arm64.zip" length="3930408" type="application/octet-stream" sparkle:edSignature="wlrmCtl3XNSYGSvIDG6aadE8THqo7gvyJVcwxJlWrLRlSjWlvTKq6OuwJvkeqS2zRY6RKTisHhDXc0yRLn2IDA=="></enclosure>
+            <enclosure url="https://github.com/MES30004E/DiskScope/releases/download/v0.2.0/DiskScope-0.2.0-arm64.zip" length="3966622" type="application/octet-stream" sparkle:edSignature="3/qyYsRCf7dM0sbLQ3lRtiRtG8MAHDnvUlpVZ29w3dg37S/Q07x1yPlh/VUPxdQT5xATo3bTU36iqF9MirxiDw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 41noWEMjEFum9ITSkIJSutWAVgMoHFYshRkv/TlKhAzVFgUowsbUC9UiYKj2wiOmBOP00E/QPde/14nD28YWBQ==
-length: 1868
+edSignature: kiuyEm8UVNqZx2yQXPABkde4YDephHzqJhga/IxqZglXFc2FpCqcCNtzHc9+vxIGixZUJD5sD4cGBXxTmZSvAg==
+length: 2000
 -->
