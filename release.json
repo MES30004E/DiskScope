@@ -1,18 +1,18 @@
 {
   "status": "released",
   "configuration": {
-    "version": "0.2.1",
-    "build": 6,
-    "previous_build": 5,
+    "version": "0.3.0",
+    "build": 7,
+    "previous_build": 6,
     "bundle_id": "app.diskscope.mac",
     "channel": "stable",
     "repository": "MES30004E/DiskScope",
     "feed_url": "https://mes30004e.github.io/DiskScope/appcast.xml",
-    "signing_mode": "self-signed",
-    "signing_certificate_sha1": "c4317bb959f86a5a7ab27911f12ddc684772ae2b",
     "public_key": "hDbpacDJ6SzMbLJnslUiTZ2ni4/EC3zYbrxtlHXQhTM=",
+    "signing_mode": "self-signed",
+    "signing_certificate_sha1": "C4317BB959F86A5A7AB27911F12DDC684772AE2B",
     "installer_format": "dmg"
   },
-  "download_url": "https://github.com/MES30004E/DiskScope/releases/download/v0.2.1/DiskScope-0.2.1-arm64.dmg",
-  "sha256": "f53696d34b4205935b2668ec91b97a8c232b96ec6bcdef945bb77060e268daf6"
+  "download_url": "https://github.com/MES30004E/DiskScope/releases/download/v0.3.0/DiskScope-0.3.0-arm64.dmg",
+  "sha256": "d36e6f3673007c9020a5aa14edd32045f32ef1a63d80b26dee33a6a4cba5e80c"
 }
