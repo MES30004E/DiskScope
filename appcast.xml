@@ -4,26 +4,30 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>DiskScope</title>
         <item>
-            <title>0.3.0</title>
-            <pubDate>Mon, 07 Dec 2026 19:50:02 +0800</pubDate>
-            <sparkle:version>7</sparkle:version>
-            <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+            <title>0.4.0</title>
+            <pubDate>Thu, 31 Dec 2026 01:45:15 +0700</pubDate>
+            <sparkle:version>8</sparkle:version>
+            <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## Smart Cleanup
+            <description sparkle:format="markdown"><![CDATA[## Open and copy files from DiskScope
 
-Open a scan and switch to Smart Cleanup to review possible ways to reclaim storage. Search and filter suggestions, inspect paths and sizes, and review your selection before confirming. DiskScope uses scan data on your Mac. Ordinary file removal moves items to Trash. Removing a saved scan clears the snapshot and keeps the scanned files.
+Open an item in its default app with Command-Down Arrow, or Control-click it and choose Open With to pick another app. Drag files and folders from the hierarchy or results into Finder or another app to copy them. The originals stay where they are.
 
-Smart Cleanup settings include size and age thresholds, excluded paths and apps, and optional Xcode build data and archive cleanup. Manage scan cache retention from Cached Scans settings.
+## A layout that stays put
 
-## Scan and window improvements
+DiskScope remembers your map style and the width of the hierarchy pane, including after a rescan.
 
-Compact windows give the file type list more room. Saved scan suggestions show their source folder and scan date. After cleanup, open windows update their scan results and volume accounting. Reading a cached scan in another DiskScope instance no longer prevents cleanup from reconciling it.
+## Fixes
+
+- Exporting a scan keeps your previous file until the new export is complete, and the status bar shows the result.
+- Control-click menus show only the actions that apply to the item.
+- More images, videos, audio, archives, documents and code files appear under the right file type instead of Other.
 ]]></description>
-            <enclosure url="https://github.com/MES30004E/DiskScope/releases/download/v0.3.0/DiskScope-0.3.0-arm64.zip" length="5152679" type="application/octet-stream" sparkle:edSignature="uxtXvHHj0hohLAwaXod/VbUSbRCAU7np9o944mMVbo50hHMc2HtmbHAuDtApk5nEEBv+toxLx5r5tAZ1PA+XDg=="></enclosure>
+            <enclosure url="https://github.com/MES30004E/DiskScope/releases/download/v0.4.0/DiskScope-0.4.0-arm64.zip" length="5182922" type="application/octet-stream" sparkle:edSignature="GfDiPLZuA9Ix/+2wTyft/8wFJhdYogulTbswxwH5IUJiCmopaY42UJFAEqz+AVJr9cVkyrURKgVnb2bkmD2OCw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Rq5l1T80GmB0WftGXqvb4KgXecI36aWPIU3VbW8GV9QV6W/fH6/hvAeS/+KnCdjUAjYeyRuX2iVyHo94HIKfDg==
-length: 2078
+edSignature: 9m7ViolmScR8gOFWtbxBIjoQ+/h9efyqbP7A2QAsJeldNCFb9PGBhkSEdAaiEcnrwZP3PzSlu76/vCD+bvFICQ==
+length: 1932
 -->
